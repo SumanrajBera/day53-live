@@ -35,7 +35,8 @@ main .card {
   border: 5px solid rgba(255, 255, 255, 0);
   border-radius: 1rem;
   margin: 10px;
-  transition: all 300ms ease;
+  box-shadow: 0 0 0px #FCBD0C;
+  transition: all 300ms linear;
 }
 main .card h1 {
   margin-top: 0.5rem;
@@ -50,6 +51,7 @@ main .card img {
      object-fit: cover;
   -o-object-position: top;
      object-position: top;
+  transition: all 300ms linear;
 }
 main .card:hover {
   box-shadow: 0 0 50px #FCBD0C;
